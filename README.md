@@ -1,0 +1,21 @@
+# MilkConduct
+
+MilkConduct takes a conductivity reading and a temperature reading of milk or colostrum, corrects the conductivity to 25 degC so readings on different days can be compared, and keeps a log next to a hand refractometer Brix reading.
+
+**Stage: research prototype. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. The OpenSCAD file has not been rendered, sliced or printed.
+
+## Contents
+- `src/milkconduct/core.py` - the calculation
+- `src/milkconduct/export.py` - writes the shared Oasis export format (checked by [oasis-discovery](https://github.com/oasisagritech/oasis-discovery))
+- `bom/parts_list.csv` - parts, no prices yet
+- `hardware/openscad/cup_holder.scad` - editable mount, CAD drafted only
+- `hardware/wiring.md` - how the parts connect
+- `docs/FIELD_PROTOCOL.md` - how to run a first honest test
+- `tests/` - `pytest -q`
+
+## Known limits
+- This repo reports conductivity (corrected to 25 degC) and Brix only. It does NOT estimate colostrum IgG: no conversion from Brix or conductivity to IgG is included, because none has been calibrated here for goat, sheep or camel colostrum.
+- The 2 % per degC temperature correction is a common default for dilute solutions; milk may differ, so check it on your own samples.
+- Any link between conductivity and udder health or colostrum quality is untested here.
+
+MIT licence. Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech. Works offline; no cloud service.

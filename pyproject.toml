@@ -1,0 +1,9 @@
+[project]
+name = "oasis-milkconduct"
+version = "0.1.0"
+description = "Electrical conductivity and Brix logging for colostrum and milk, with temperature correction to 25 degC."
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
