@@ -1,6 +1,6 @@
 id,part,qty,notes,price_usd
 01,Conductivity probe with a cell constant you know,1,food-safe materials needed,
-02,Temperature probe (food-safe, waterproof),1,reads in the same cup,
+02,Temperature probe (food-safe and waterproof),1,reads in the same cup,
 03,Microcontroller or Raspberry Pi,1,logger,
 04,Hand Brix refractometer,1,read by eye and typed in,
 05,Sample cups,1,same cup every time,
