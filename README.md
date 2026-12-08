@@ -12,6 +12,7 @@ MilkConduct takes a conductivity reading and a temperature reading of milk or co
 - `hardware/wiring.md` - how the parts connect
 - `docs/FIELD_PROTOCOL.md` - how to run a first honest test
 - `tests/` - `pytest -q`
+- `sim/` - virtual build: simulated samples run through the correction, with findings (`sim/README.md`)
 
 ## Known limits
 - This repo reports conductivity (corrected to 25 degC) and Brix only. It does NOT estimate colostrum IgG: no conversion from Brix or conductivity to IgG is included, because none has been calibrated here for goat, sheep or camel colostrum.
