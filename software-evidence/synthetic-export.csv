@@ -1,0 +1,4 @@
+site_id,entity_id,batch_id,timestamp_utc,kit_slug,kit_version,kit_doi,quality_flag,operator_id,data_origin,raw_ms_cm,temp_c,ec_25c_ms_cm,brix_pct
+SIM,SIM01,SIM01,2026-01-01T00:00:00Z,milkconduct,0.2.0,10.5281/zenodo.24876751,OK,REPLAY,SYNTHETIC,4,15,5.0,18.5
+SIM,SIM01,SIM01,2026-01-01T00:10:00Z,milkconduct,0.2.0,10.5281/zenodo.24876751,OK,REPLAY,SYNTHETIC,5,25,5.0,18.5
+SIM,SIM01,SIM01,2026-01-01T00:20:00Z,milkconduct,0.2.0,10.5281/zenodo.24876751,OK,REPLAY,SYNTHETIC,6,35,5.0,18.5

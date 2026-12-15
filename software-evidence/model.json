@@ -1,0 +1,191 @@
+{
+  "note": "Predicted from assumed milk behaviour and sensor errors; not measured.",
+  "runs": 50,
+  "seed": 20261215,
+  "coefficient_error_pct": {
+    "0.016": {
+      "5": 13.33333333333333,
+      "15": 4.999999999999982,
+      "20": 2.2222222222222143,
+      "30": -1.8181818181818188,
+      "37": -3.8709677419354827
+    },
+    "0.018": {
+      "5": 6.666666666666665,
+      "15": 2.499999999999991,
+      "20": 1.1111111111111072,
+      "30": -0.909090909090915,
+      "37": -1.9354838709677469
+    },
+    "0.020": {
+      "5": 0.0,
+      "15": 0.0,
+      "20": 0.0,
+      "30": 0.0,
+      "37": 0.0
+    },
+    "0.022": {
+      "5": -6.666666666666654,
+      "15": -2.500000000000002,
+      "20": -1.1111111111111072,
+      "30": 0.9090909090908816,
+      "37": 1.9354838709677358
+    },
+    "0.024": {
+      "5": -13.33333333333333,
+      "15": -5.000000000000004,
+      "20": -2.2222222222222254,
+      "30": 1.81818181818183,
+      "37": 3.8709677419354938
+    }
+  },
+  "sessions": {
+    "sample at 20-30 degC, read after 2 min": {
+      "session": {
+        "sample_c": [
+          20.0,
+          30.0
+        ],
+        "room_c": 25.0,
+        "read_after_s": 120.0,
+        "probe_tau_s": 20.0,
+        "probe_offset_u": 0.5,
+        "true_alpha": [
+          0.018,
+          0.022
+        ],
+        "cell_gain_u": 0.01,
+        "reseat_sd": 0.01
+      },
+      "mean_abs_error_pct": 0.8630899789281138,
+      "p90_abs_error_pct": 1.6399179788603269,
+      "median_cv_of_5_reads_pct": 0.8994032990516598
+    },
+    "sample at 20-30 degC, read after 10 s": {
+      "session": {
+        "sample_c": [
+          20.0,
+          30.0
+        ],
+        "room_c": 25.0,
+        "read_after_s": 10,
+        "probe_tau_s": 20.0,
+        "probe_offset_u": 0.5,
+        "true_alpha": [
+          0.018,
+          0.022
+        ],
+        "cell_gain_u": 0.01,
+        "reseat_sd": 0.01
+      },
+      "mean_abs_error_pct": 2.5135001110040807,
+      "p90_abs_error_pct": 4.4897114904170055,
+      "median_cv_of_5_reads_pct": 0.9408949734888024
+    },
+    "warm from the udder (35-39 degC), read after 2 min": {
+      "session": {
+        "sample_c": [
+          35,
+          39
+        ],
+        "room_c": 25.0,
+        "read_after_s": 120.0,
+        "probe_tau_s": 20.0,
+        "probe_offset_u": 0.5,
+        "true_alpha": [
+          0.018,
+          0.022
+        ],
+        "cell_gain_u": 0.01,
+        "reseat_sd": 0.01
+      },
+      "mean_abs_error_pct": 0.9631486570348542,
+      "p90_abs_error_pct": 2.0515389810785294,
+      "median_cv_of_5_reads_pct": 0.887320490631929
+    },
+    "warm from the udder, read after 10 s": {
+      "session": {
+        "sample_c": [
+          35,
+          39
+        ],
+        "room_c": 25.0,
+        "read_after_s": 10,
+        "probe_tau_s": 20.0,
+        "probe_offset_u": 0.5,
+        "true_alpha": [
+          0.018,
+          0.022
+        ],
+        "cell_gain_u": 0.01,
+        "reseat_sd": 0.01
+      },
+      "mean_abs_error_pct": 10.651724939653212,
+      "p90_abs_error_pct": 12.948372997939655,
+      "median_cv_of_5_reads_pct": 1.2566800735386496
+    },
+    "from the fridge (4-8 degC), read after 2 min": {
+      "session": {
+        "sample_c": [
+          4,
+          8
+        ],
+        "room_c": 25.0,
+        "read_after_s": 120.0,
+        "probe_tau_s": 20.0,
+        "probe_offset_u": 0.5,
+        "true_alpha": [
+          0.018,
+          0.022
+        ],
+        "cell_gain_u": 0.01,
+        "reseat_sd": 0.01
+      },
+      "mean_abs_error_pct": 2.2073384043898607,
+      "p90_abs_error_pct": 4.320296679010578,
+      "median_cv_of_5_reads_pct": 1.0148543067561293
+    },
+    "warm from the udder, milk alpha 0.016-0.024": {
+      "session": {
+        "sample_c": [
+          35,
+          39
+        ],
+        "room_c": 25.0,
+        "read_after_s": 120.0,
+        "probe_tau_s": 20.0,
+        "probe_offset_u": 0.5,
+        "true_alpha": [
+          0.016,
+          0.024
+        ],
+        "cell_gain_u": 0.01,
+        "reseat_sd": 0.01
+      },
+      "mean_abs_error_pct": 1.5393543841179302,
+      "p90_abs_error_pct": 3.065892419104201,
+      "median_cv_of_5_reads_pct": 0.8810624019961977
+    },
+    "from the fridge, milk alpha 0.016-0.024": {
+      "session": {
+        "sample_c": [
+          4,
+          8
+        ],
+        "room_c": 25.0,
+        "read_after_s": 120.0,
+        "probe_tau_s": 20.0,
+        "probe_offset_u": 0.5,
+        "true_alpha": [
+          0.016,
+          0.024
+        ],
+        "cell_gain_u": 0.01,
+        "reseat_sd": 0.01
+      },
+      "mean_abs_error_pct": 4.0695228479313315,
+      "p90_abs_error_pct": 6.931007288762738,
+      "median_cv_of_5_reads_pct": 1.1328168300894967
+    }
+  }
+}

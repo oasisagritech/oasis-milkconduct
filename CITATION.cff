@@ -3,15 +3,15 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'MilkConduct: temperature-corrected conductivity and Brix records for milk and colostrum'
-abstract: Logs the electrical conductivity of milk or colostrum corrected to 25 °C, next to a hand refractometer
-  Brix reading, so readings from different days can be compared. It does not estimate IgG. It is a research
-  prototype; nothing has been built or measured yet.
+abstract: MilkConduct software prototype for temperature correction and csv export. Three synthetic readings
+  at 15, 25 and 35 °C corrected to 5 mS/cm using the assumed coefficient. The existing model also ran
+  50 repeats per setting with seed 20261215. Physical calibration and field validation are pending.
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.1.0
+version: 0.2.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-milkconduct
 url: https://oasisagritech.org/products/milkconduct/

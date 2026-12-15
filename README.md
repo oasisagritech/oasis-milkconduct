@@ -1,8 +1,10 @@
 # MilkConduct
 
+**Software prototype (TRL 3)** · Temperature correction and CSV export. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 MilkConduct takes a conductivity reading and a temperature reading of milk or colostrum, corrects the conductivity to 25 degC so readings on different days can be compared, and keeps a log next to a hand refractometer Brix reading.
 
-**Stage: research prototype. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. The OpenSCAD file has not been rendered, sliced or printed.
+**Stage: research prototype. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. Physical print and fit checks are pending.
 
 ## Contents
 - `src/milkconduct/core.py` - the calculation
@@ -22,7 +24,7 @@ MilkConduct takes a conductivity reading and a temperature reading of milk or co
 Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech. Works offline; no cloud service.
 
 ## Cite
-Haddad H. (2026). MilkConduct v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24876751
+Haddad H. (2026). MilkConduct v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24876751
 
 ## License
 
