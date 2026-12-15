@@ -1,10 +1,10 @@
 # MilkConduct
 
-**Software prototype (TRL 3)** · Temperature correction and CSV export. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Temperature correction and CSV export: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 MilkConduct takes a conductivity reading and a temperature reading of milk or colostrum, corrects the conductivity to 25 degC so readings on different days can be compared, and keeps a log next to a hand refractometer Brix reading.
 
-**Stage: research prototype. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. Physical print and fit checks are pending.
+**Stage: concept. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. The OpenSCAD file has not been rendered, sliced or printed.
 
 ## Contents
 - `src/milkconduct/core.py` - the calculation
