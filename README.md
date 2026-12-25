@@ -4,13 +4,13 @@
 
 MilkConduct takes a conductivity reading and a temperature reading of milk or colostrum, corrects the conductivity to 25 degC so readings on different days can be compared, and keeps a log next to a hand refractometer Brix reading.
 
-**Stage: concept. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are given where a source was found; the conductivity probe, refractometer, sample cups and calibration solutions still need a quote. The OpenSCAD file has not been rendered, sliced or printed.
+**Stage: concept. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are given where a source was found; the conductivity probe, refractometer, sample cups and calibration solutions still need a quote. The OpenSCAD file has been rendered but not sliced or printed.
 
 ## Contents
 - `src/milkconduct/core.py` - the calculation
 - `src/milkconduct/export.py` - writes the shared Oasis export format (checked by [oasis-discovery](https://github.com/oasisagritech/oasis-discovery))
 - `bom/parts_list.csv` - parts, with prices where a source was found
-- `hardware/openscad/cup_holder.scad` - editable mount, CAD drafted only
+- `hardware/openscad/cup_holder.scad` - editable mount, CAD rendered only
 - `hardware/wiring.md` - how the parts connect
 - `docs/FIELD_PROTOCOL.md` - how to run a first honest test
 - `tests/` - `pytest -q`
