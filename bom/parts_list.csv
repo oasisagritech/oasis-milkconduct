@@ -1,7 +1,7 @@
-id,part,qty,notes,price_usd
-01,Conductivity probe with a cell constant you know,1,food-safe materials needed,
-02,Temperature probe (food-safe and waterproof),1,reads in the same cup,
-03,Microcontroller or Raspberry Pi,1,logger,
-04,Hand Brix refractometer,1,read by eye and typed in,
-05,Sample cups,1,same cup every time,
-06,Calibration solutions for conductivity,1,needed before any use,
+id,part,qty,notes,unit_usd_low,unit_usd_high,source
+01,Conductivity probe with a cell constant you know,1,food-safe materials needed,,,Local electronics shop; needs a quote
+02,Temperature probe (food-safe and waterproof),1,reads in the same cup,9.95,9.95,https://www.adafruit.com/product/381
+03,Microcontroller or Raspberry Pi,1,logger; Pico 2 with header to Zero 2 W,7.50,19.05,https://www.adafruit.com/product/5291
+04,Hand Brix refractometer,1,read by eye and typed in,,,Local electronics shop; needs a quote
+05,Sample cups,1,same cup every time,,,Local electronics shop; needs a quote
+06,Calibration solutions for conductivity,1,needed before any use,,,Local electronics shop; needs a quote
