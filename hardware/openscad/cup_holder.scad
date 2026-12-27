@@ -2,6 +2,16 @@
 // CAD drafted. Rendered to STL; not sliced or printed. Check every dimension against the real part first.
 // Revision 3 (2026-12-18): 2.4 mm closed web with a 4 mm rim, a 4 mm collar round the probe holes
 // and four ribs; rounded and chamfered edges. Same diameter, probe holes, spacing and 4 mm grip length.
+
+// ---------- material profile: https://oasisagritech.org/designs/print-guide/ ----------
+// Starting values, not print-tested. Export mating parts with the same profile.
+material_profile = "PLA_BENCH";  // "PLA_BENCH" (geometry as drawn) | "PETG_FIELD" | "ASA_FIELD"
+shrink_comp = -1;                // added size in percent; -1 = profile value (ASA 0.3, others 0)
+fit_clearance = -1;              // added radial clearance in mm on sliding and snap fits; -1 = profile value
+mat_shrink = shrink_comp >= 0 ? shrink_comp : material_profile == "ASA_FIELD" ? 0.3 : 0;
+mat_fit = fit_clearance >= 0 ? fit_clearance : material_profile == "ASA_FIELD" ? 0.2 : material_profile == "PETG_FIELD" ? 0.1 : 0;
+assert(material_profile == "PLA_BENCH" || material_profile == "PETG_FIELD" || material_profile == "ASA_FIELD", "unknown material_profile");
+module mat_scale() { scale((1 + mat_shrink / 100) * [1, 1, 1]) children(); }
 cup_d = 60;      // mm, inner diameter of the sample cup (measure yours)
 probe_d = 12;     // mm
 lid_t = 4;        // height at the rim and round the probe holes (unchanged)
@@ -38,8 +48,8 @@ module lid() {
           }
       }
     }
-    translate([-10,0,-1]) cylinder(d=probe_d+0.3, h=lid_t+2, $fn=48);
-    translate([10,0,-1]) cylinder(d=probe_d+0.3, h=lid_t+2, $fn=48);
+    translate([-10,0,-1]) cylinder(d=probe_d+0.3+2*mat_fit, h=lid_t+2, $fn=48);
+    translate([10,0,-1]) cylinder(d=probe_d+0.3+2*mat_fit, h=lid_t+2, $fn=48);
   }
 }
-lid();
+mat_scale() lid();
