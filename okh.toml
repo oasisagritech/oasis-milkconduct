@@ -1,0 +1,45 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "MilkConduct"
+repo = "https://github.com/oasisagritech/oasis-milkconduct"
+version = "0.2.0"
+release = "https://doi.org/10.5281/zenodo.24876750"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A conductivity and temperature reading of milk or colostrum, corrected to 25 °C and logged next to a hand Brix reading, so readings from different days can be compared. Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.24876750"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+bom = "bom/parts_list.csv"
+manufacturing-instructions = "hardware/wiring.md"
+user-manual = "docs/FIELD_PROTOCOL.md"
+source = ["hardware/openscad/cup_holder.scad"]
+
+[[image]]
+location = "hardware/openscad/preview.png"
+depicts = "Preview of the MilkConduct design"
+
+[[part]]
+name = "cup holder"
+tsdc = "3DP"
+source = "hardware/openscad/cup_holder.scad"
+export = ["hardware/openscad/stl/cup_holder.stl"]
+[part.outer-dimensions]
+width = 68.0
+depth = 68.0
+height = 4.0
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.24876750"
+installation-guide = "README.md"
